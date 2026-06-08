@@ -1,0 +1,191 @@
+.about-wrapper {
+  width: 100%;
+  background: #f8f8f8;
+  position: relative;
+  overflow: hidden;
+  padding: 80px 0;
+}
+
+.about-curve {
+  position: absolute;
+  left: 50%;
+  top: 420px;
+
+  width: 1050px;
+  height: 400px;
+
+  transform: translateX(-50%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Keep content above curve */
+
+.about-section {
+  position: relative;
+  z-index: 2;
+}
+
+.about-section {
+  width: 90%;
+  max-width: 1300px;
+  margin: 0 auto 120px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 100px;
+  position: relative;
+  z-index: 2;
+}
+
+.reverse {
+  flex-direction: row-reverse;
+}
+
+.about-content {
+  flex: 1;
+}
+
+.about-content h2 {
+  font-size: 72px;
+  font-weight: 500;
+  line-height: 1.05;
+  color: #111;
+  margin-bottom: 30px;
+}
+
+/* Green Highlight */
+
+.green-bg{
+  background:#d9f1df;
+  padding:0 15px;
+  border-radius:30px;
+}
+
+/* Scribble Words */
+
+.scribble-word{
+  position:relative;
+  display:inline-block;
+}
+
+/* Yellow Scribble Line 1 */
+
+.line1{
+  position:absolute;
+  width:120%;
+  height:4px;
+  background:#f5bf3c;
+  left:-10%;
+  bottom:-8px;
+  transform:rotate(-3deg);
+}
+
+/* Yellow Scribble Line 2 */
+
+.line2{
+  position:absolute;
+  width:90%;
+  height:4px;
+  background:#f5bf3c;
+  left:5%;
+  bottom:-18px;
+  transform:rotate(-6deg);
+}
+
+.about-content p {
+  color: #444;
+  line-height: 1.8;
+  font-size: 18px;
+  max-width: 550px;
+  margin-bottom: 30px;
+}
+
+.about-content a {
+  text-decoration: none;
+  color: #111;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.image-box {
+  position: relative;
+}
+
+.image-box img {
+  width: 420px;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* Pink Square */
+.square {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background: #ff6677;
+  right: -40px;
+  top: 30px;
+  transform: rotate(12deg);
+  z-index: -1;
+}
+
+/* Pink Triangle */
+.triangle {
+  position: absolute;
+  left: -40px;
+  top: 40px;
+  width: 0;
+  height: 0;
+  border-left: 70px solid transparent;
+  border-right: 70px solid transparent;
+  border-bottom: 120px solid #ff6677;
+  z-index: -1;
+}
+
+.triangle.small {
+  left: 250px;
+  top: 300px;
+  transform: scale(0.8);
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .about-content h2 {
+    font-size: 52px;
+  }
+
+  .image-box img {
+    width: 320px;
+    height: 320px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .about-section,
+  .reverse {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .about-content h2 {
+    font-size: 42px;
+  }
+
+  .about-content p {
+    margin: auto;
+    margin-bottom: 25px;
+  }
+
+  .image-box img {
+    width: 280px;
+    height: 280px;
+  }
+
+  .curve-line {
+    display: none;
+  }
+}

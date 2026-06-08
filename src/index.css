@@ -1,13 +1,162 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body{
+  font-family:'Outfit',sans-serif;
+  background:#ffffff;
+  color:#111;
+  overflow-x:hidden;
+}
+
+section{
+  width:100%;
+}
+
+img{
+  max-width:100%;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+@media(max-width:768px){
+
+  .navbar{
+    padding:20px;
+  }
+
+  .hero h1{
+    font-size:48px;
+  }
+
+  .about{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .about img{
+    width:300px;
+    height:300px;
+  }
+
+  .services h2{
+    font-size:40px;
+  }
+
+  .service-row span:first-child{
+    font-size:24px;
+  }
+
+  .newsletter h2{
+    font-size:50px;
+  }
+
+  .footer{
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+}
+
+/* ===================== */
+/* Decorative Elements */
+/* ===================== */
+
+.purple-blob{
+  position:absolute;
+  top:220px;
+  right:80px;
+
+  width:90px;
+  height:130px;
+
+  background:#8a2be2;
+
+  border-radius:
+    50% 30% 60% 40% /
+    30% 60% 40% 70%;
+
+  transform:rotate(20deg);
+
+  z-index:-1;
+}
+
+.triangle{
+  position:absolute;
+  width:0;
+  height:0;
+  z-index:-1;
+}
+
+.triangle-1{
+  top:900px;
+  left:120px;
+
+  border-left:50px solid transparent;
+  border-right:50px solid transparent;
+  border-bottom:90px solid #ff6b81;
+}
+
+.triangle-2{
+  top:1400px;
+  right:180px;
+
+  border-left:50px solid transparent;
+  border-right:50px solid transparent;
+  border-bottom:90px solid #ff6b81;
+}
+
+.curve-line{
+  position:absolute;
+
+  top:800px;
+  left:0;
+
+  width:100%;
+  z-index:-1;
+}
+
+.gradient-circle{
+  position:absolute;
+
+  width:250px;
+  height:250px;
+
+  background:radial-gradient(
+    circle,
+    rgba(255,182,193,.5),
+    transparent
+  );
+
+  filter:blur(40px);
+
+  z-index:-2;
+}
+
+@keyframes float {
+
+  0%{
+    transform:translateY(0px);
+  }
+
+  50%{
+    transform:translateY(-15px);
+  }
+
+  100%{
+    transform:translateY(0px);
+  }
+}
+
+.purple-blob,
+.triangle,
+.avatar{
+  animation:float 4s ease-in-out infinite;
 }
